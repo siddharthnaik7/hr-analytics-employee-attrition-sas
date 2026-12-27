@@ -100,6 +100,7 @@ Alternate Hypothesis: (HA: pTS != pES) The alternative hypothesis would be that 
 */
 
 PROC TTEST  DATA=work.turnover_raw alpha=0.05;
+class left;
 VAR satisfaction_level;
 run;
 
